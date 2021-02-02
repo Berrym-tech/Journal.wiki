@@ -9,7 +9,7 @@ Outcome:
 Physical Address: 00-50-56-99-2A-43
 DNS Servers: 216.93.145.253
 
-**Ping**
+**Command: Ping**
 Outcome:
 Screenshots taken and are in the photos attached to the submitted assignment.
 
