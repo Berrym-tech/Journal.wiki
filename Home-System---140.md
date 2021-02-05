@@ -1,0 +1,1 @@
+[Home Systems 140](https://github.com/Berrym-tech/Journal/wiki/System-Fundamentals----Connecting-to-Cyber.Local)
