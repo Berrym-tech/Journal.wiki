@@ -2,5 +2,5 @@ In this lab we had to create an entire network system that ran from a laptop to 
 
 ## Commands Used
 
-*Ping
-*Tracert
+* Ping
+* Tracert
