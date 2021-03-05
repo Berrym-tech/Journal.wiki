@@ -5,6 +5,7 @@ System Fundamentals
 **Design Overview**
 * Benjamin Bloom chaired a committee called Bloom’s Taxonomy that helped to classify learning objectives.
 * Creating, Evaluating, Analyzing, Applying, Understanding and Remembering
+
 **Computer System Design**
 * To make a fire Gaming PC you would need
 Powerful multi-core processor(s)
@@ -27,13 +28,16 @@ Large display or dual displays
 Large-capacity hard drive(s)
 Optional peripherals such as digital tablets, scanners, plotters, and 3D printers
 Good-quality mouse or input device
+
 **Motherboard and Associated Component Design**
 * The motherboard, chipset, and CPU are all directly related to one another and should be connected together (don’t get other designs when building your own computer, stick to the same company).
 * Processor technology length is measured in nanometers.
 * A nanometer is 10^-9
+
 **Storage Subsystem Design**
 * The storage subsystem consists of magnetic and/or flash technologies for internal or external hard drives.
 * When adding, replacing, or building a storage subsystem, you must take into account what you need, how long you plan on storing the data, and how long you think you will be using the storage subsystem. After all this you should know what you need to upgrade your computer.
+
 **Troubleshooting Overview**
 * Technicians must use all available resources, including documentation for a particular peripheral, motherboard, or computer; the Internet; their five senses; other technicians; corporate documentation; textbooks; experience with similar problems; training materials; previous service history on a particular computer and more.
 * In the end, Computer Technicians need to use every possible resource to solve a issue that someone is having with their computer.
