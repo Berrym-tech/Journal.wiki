@@ -42,5 +42,6 @@ Good-quality mouse or input device
 * Technicians must use all available resources, including documentation for a particular peripheral, motherboard, or computer; the Internet; their five senses; other technicians; corporate documentation; textbooks; experience with similar problems; training materials; previous service history on a particular computer and more.
 * In the end, Computer Technicians need to use every possible resource to solve a issue that someone is having with their computer.
 
+**Questions**
 1. Most important components are Motherboard, Ram and Processors. This would be the same if I was building a computer for a family member.
 2. The last time I had to troubleshoot with my computer, I opened task manager to see if I had any issues with programs and then after that I went to the command prompt to check and see how everything was running. I did also check my storage and RAM just for a safety check. I think that this worked better than what the book would've suggested because I check everything with this strategy. 
