@@ -16,9 +16,10 @@ Binary only has 2 digits, 0 and 1.
 We start to do the same thing and follow the same rules as Base 10 but we only use the digits 1 and 0 instead of 0-9.
 So the example below is 1010. In binary the way to solve this is to write it out and use a table.
 
-1	0	1	0
-2^3	2^2	2^1	2^0
-8	0	2	0
+**1 -- 2^3 -- 8**
+**0 -- 2^2 -- 0**
+**1 -- 2^1 -- 2**
+**0 -- 2^0 -- 0**
 
 So for the equation 1010 in binary, it adds up to only 10.
 This is the same for Octal and Hexadecimal but those also require the use of letters.
