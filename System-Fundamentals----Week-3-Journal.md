@@ -96,6 +96,8 @@ Performance utility in windows Task Manager. Field, Total Physical Memory, Cache
 ### **Flash Memory**
 Stores Data even when the computer is off. Solid- State Memory.
 
+## **Questions**
+
 _**Based on the number of applications you typically run and the amount of physical RAM on your system, do you think your personal computer should use a larger or smaller page file?**_
 
 I believe that my computer should use a smaller page file because it does not have that much ram at all.
