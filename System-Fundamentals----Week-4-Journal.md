@@ -28,6 +28,6 @@ Multilevel Indexed Allocation- Small files can be accessed through the first 12 
 
 **Chained (Linked) Allocation-** This is achieved by allowing the disk space to be allocated randomly. A file’s space is linked to a list of blocks. The computer uses pointers are maintained to the first and last blocks. Each of the blocks will point to its successor.
 
-**Questions**
+_**Questions**_
 I have used cloud storage in the past. I actually prefer to use cloud storage because it is more easily accessible when you are not at your main computer.
 I believe that Continuous Allocation is the best method for allocating hard drive space.
