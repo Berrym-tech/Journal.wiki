@@ -17,8 +17,11 @@ We start to do the same thing and follow the same rules as Base 10 but we only u
 So the example below is 1010. In binary the way to solve this is to write it out and use a table.
 
 **1 -- 2^3 -- 8**
+
 **0 -- 2^2 -- 0**
+
 **1 -- 2^1 -- 2**
+
 **0 -- 2^0 -- 0**
 
 So for the equation 1010 in binary, it adds up to only 10.
