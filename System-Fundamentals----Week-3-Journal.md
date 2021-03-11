@@ -81,7 +81,7 @@ _Give Preference to Processes Holding Key Resources-_ Even though a low priority
 
 _Degrade Gracefully Under Heavy Loads-_ A scheduling mechanism should not collapse under heavy system load.
 
-### **Memory Overview**
+## **Memory Overview**
 There are 2 types of memory RAM (random access memory) and ROM (read only memory). RAM is divided into 2 parts, Dynamic RAM and Static RAM. Most memory stored in a motherboard is Dynamic RAM. Static RAM is also known as Cache Memory.
 
 ### **Planning a Memory Installation**
