@@ -31,14 +31,15 @@ _Non-Contiguous Organization-_ Computer memory is organized into varying locatio
 
 Most common way for memory to be protected. A segment has a set length to it and a set amount of permissions that allow it to only access or do certain things or commands.
 
-Process Management
-The Concept of Process
+## **Process Management**
+
+**_The Concept of Process_**
 Process Execution, Activity, Procedures and units
 
-Process Management
+**_Process Management_**
 Operating system keeps track of every single process that the computer will run.
 
-Process States
+**_Process States_**
 Executing- The process is currently running and has control of a CPU.
 Waiting- The process is currently able to run, but must wait until a CPU becomes available.
 Blocked- The process is currently waiting on I/O, either for input to arrive or
