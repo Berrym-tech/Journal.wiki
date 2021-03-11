@@ -1,6 +1,6 @@
 **Binary Numbers and Base Systems as Fast as Possible**
 
-**Binary -** Computers turning on and off are represented by the numbers 1 or 0.
+Binary - Computers turning on and off are represented by the numbers 1 or 0.
 
 Decimal is also known as Base 10
 Positional Notation is used for all the base systems.
@@ -19,6 +19,7 @@ So the example below is 1010. In binary the way to solve this is to write it out
 1	0	1	0
 2^3	2^2	2^1	2^0
 8	0	2	0
+
 So for the equation 1010 in binary, it adds up to only 10.
 This is the same for Octal and Hexadecimal but those also require the use of letters.
 
