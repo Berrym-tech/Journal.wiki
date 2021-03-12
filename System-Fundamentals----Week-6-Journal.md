@@ -6,7 +6,13 @@ The three major tool categories are System Tools, Storage, and Services and Appl
 
 ## **Managing Services And Applications**
 
+_Service-_ is an application that can be started using this window or configured so that it starts when the computer boots.
+
+If you double-click a service, you can use the Recovery tab to determine what happened when a service fails a first time, a second time, and even a third time.
+
 ## **Overview of the Windows Boot Process**
+
+When a computer boots and after executing the power-on self-test, the computer looks for an operating system.
 
 ## **Recovery Console**
 
