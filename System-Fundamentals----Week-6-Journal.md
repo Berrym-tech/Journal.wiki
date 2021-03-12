@@ -29,7 +29,7 @@ Operating systems typically include a file manager.
 ## **Search Utility**
 
 
-## **Image Viewer **
+## **Image Viewer**
 
 ## **Disk Cleanup**
 
