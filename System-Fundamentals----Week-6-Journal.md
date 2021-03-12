@@ -1,5 +1,9 @@
 ## **Computer Management Console**
 
+The Microsoft Management Console holds snap-ins, which are tools that are used to maintain a computer.
+
+The three major tool categories are System Tools, Storage, and Services and Applications.
+
 ## **Managing Services And Applications**
 
 ## **Overview of the Windows Boot Process**
