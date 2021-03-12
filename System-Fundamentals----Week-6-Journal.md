@@ -14,14 +14,6 @@ If you double-click a service, you can use the Recovery tab to determine what ha
 
 When a computer boots and after executing the power-on self-test, the computer looks for an operating system.
 
-## **Recovery Console**
-
-## **Advanced Boot Options/Startup Settings Menu**
-
-## **System Configuration Utility**
-
-## **Task Manager**
-
 ## **File Manager**
 A file manager is a utility that performs functions related to file management. 
 
