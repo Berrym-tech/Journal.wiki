@@ -79,3 +79,7 @@ A file compression utility shrinks the size of a file(s).
 A media player is a program that allows you to view images and animation, listen to audio, and watch video files on your computer
 
 ## **Questions**
+
+1. Task Scheduler is the program I am choosing and I actually may use this in my day to day because it would keep me up to date on updating my computer or updating apps that need to be updated that I didn't know needed to be updated.
+
+2. The Usefulness of Task Manager is that you are able to see which programs are running and which are taking up too much RAM or storage space. You can then stop those tasks and restart them when you need to. I use task manager so often because when I game, I want to optimize everything which takes a lot of RAM and even power so I have to stop other tasks and then restart them when I am done gaming.
