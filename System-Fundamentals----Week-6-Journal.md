@@ -42,7 +42,15 @@ A disk cleanup utility searches for and removes unnecessary files.
 
 ## **Uninstaller**
 
+An uninstaller is a utility that removes a program, as well as any associated entries in the system files. 
+
+The uninstaller deletes files and folders from the hard disk, as well as removes program entries from the system files.
+
 ## **Disk Defragmenter**
+
+A disk defragmenter is a utility that reorganizes the files and unused space on a computer’s hard disk so that the operating system accesses data more quickly and programs run faster. 
+
+Fragmentation slows down disk access and thus the performance of the entire computer. Defragmentation helps to stop this process.
 
 ## **Backup and Restore Utilities**
 
