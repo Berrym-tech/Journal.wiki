@@ -28,10 +28,17 @@ Operating systems typically include a file manager.
 
 ## **Search Utility**
 
+A search utility is a program that attempts to locate a file on your computer based on criteria you specify. 
 
 ## **Image Viewer**
 
+An image viewer is a utility that allows users to display, copy, and print the contents of a graphics file, such as a photo.
+This allows the user to look at the image without having to go open an image editing program.
+
 ## **Disk Cleanup**
+
+
+A disk cleanup utility searches for and removes unnecessary files. 
 
 ## **Uninstaller**
 
