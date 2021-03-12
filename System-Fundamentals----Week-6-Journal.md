@@ -54,14 +54,26 @@ Fragmentation slows down disk access and thus the performance of the entire comp
 
 ## **Backup and Restore Utilities**
 
+A backup utility allows users to copy, or back up, selected files or an entire harddisk to another storage medium such as an external hard disk, optical disc, USB flash drive, or tape.
+
 ## **Screen Saver**
+
+A screen saver is a utility that causes a display device’s screen to show a moving image or blank screen if no keyboard or mouse activity occurs for a specified time. 
 
 ## **Personal Firewall**
 
+A personal firewall is a utility that detects and protects a personal computer from unauthorized intrusions.
+
 ## **Antivirus Programs**
+
+To protect a computer from virus attacks, people will install an antivirus program and update it frequently. 
 
 ## **File Compression**
 
+A file compression utility shrinks the size of a file(s).
+
 ## **Media Player**
+
+A media player is a program that allows you to view images and animation, listen to audio, and watch video files on your computer
 
 ## **Questions**
