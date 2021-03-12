@@ -28,9 +28,34 @@ Engineers and design engineers use computer-aided design (CAD) and computer-aide
 7. Optional peripherals such as digital tablets, scanners, plotters, and 3D printers
 8. Good-quality mouse or input device
 
+### **Gaming PC**
+
+**This would Include**
+1. Powerful multicore processor(s)
+2. High-end video cards (with maximum video RAM and specialized GPU)
+3. High-definition sound card and speakers
+4. High-end system cooling
+5. An SSD
+6. Large amount of RAM
+7. Large display or dual displays
+8. Quality mouse
+9. Optional gaming console
+10. Headphone with microphone
+11. Optional 3D glasses (if supported by the video card and monitor)
+
+And Many more things.
+
 ## **Motherboard and Associated Component Design**
 
+The motherboard, chipset, and CPU are all directly related to one another and should be designed in conjunction with one another.
+
+Traditionally, the smaller the technology, the less heat produced. With lower heat, some components can be made to run faster, but that is not always the case.
+
+When you are using an Intel Motherboard you have to stay with the Intel designs and keep using Intel for other things that are directly attached to it. This also is the same for AMD Motherboards.
+
 ## **Storage Subsystem Design**
+
+The storage subsystem consists of magnetic or flash technologies for internal or external hard drives, flash storage (including SSDs), or optical drives.
 
 ## **Troubleshooting Overview**
 
