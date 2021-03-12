@@ -10,11 +10,11 @@ Intel and AMD processors are the main 2 processors
 
 Processors come in a variety of speeds, measured in gigahertz (GHz).
 
-** _Busses-_** 1’s and 0’s. They will run inside the processor and travel from one place to another.
+_**Busses-**_ 1’s and 0’s. They will run inside the processor and travel from one place to another.
 
-** _Internal Data Bus-_** The electric lines inside the CPU.
+_**Internal Data Bus-**_ The electric lines inside the CPU.
 
-**_ALUS-_** A processor has a special component called the arithmetic logic unit (ALU), which does all the calculations and comparison logic that the computer needs.
+_**ALUS-**_ A processor has a special component called the arithmetic logic unit (ALU), which does all the calculations and comparison logic that the computer needs.
 
 For a CPU to communicate with devices in the outside world, such as a printer, the 1s and 0s travel on the external data bus.
 
