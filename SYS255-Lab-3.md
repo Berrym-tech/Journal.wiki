@@ -1,0 +1,1 @@
+In this lab we had to create a DHCP server and connect it to our network. In this lab I had some troubles trying to run a ssh command because my PowerShell decided that it was not going to run. Took me a few days and a little bit of help to realize that I was using the wrong PowerShell terminal and once I fixed that problem I was able to fly through the lab with no problems.
